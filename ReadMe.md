@@ -1,4 +1,4 @@
-<a href="https://www.techdoug.me/">
+<a href="https://techdoug.com/">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.webp">
     <img src="assets/banner-dark.webp" alt="Douglas Oliveira — desenvolvedor full-stack e IA aplicada, hoje na Humana AI">
@@ -6,10 +6,10 @@
 </a>
 
 <p align="center">
-  <a href="https://www.techdoug.me/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-techdoug.me-70BDFF?style=for-the-badge&labelColor=0B1118" alt="Portfólio"></a>
+  <a href="https://techdoug.com/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-techdoug.com-70BDFF?style=for-the-badge&labelColor=0B1118" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/douglas-oliveira-627088188/"><img src="https://img.shields.io/badge/LinkedIn-Douglas%20Oliveira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1118" alt="LinkedIn"></a>
   <a href="mailto:doug.dev@hotmail.com"><img src="https://img.shields.io/badge/E--mail-doug.dev%40hotmail.com-70BDFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1118" alt="E-mail"></a>
-  <a href="https://www.techdoug.me/assets/Douglas_Oliveira.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-70BDFF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=0B1118" alt="Currículo em PDF"></a>
+  <a href="https://techdoug.com/assets/Douglas_Oliveira.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-70BDFF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=0B1118" alt="Currículo em PDF"></a>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ### Sobre mim
 
-- Hoje na **[Humana AI](https://www.techdoug.me/#experiencia)**: integro LLMs, agentes, ferramentas e respostas em streaming a uma plataforma web, com React/TypeScript, Node.js/Next.js e PostgreSQL.
+- Hoje na **[Humana AI](https://techdoug.com/#experiencia)**: integro LLMs, agentes, ferramentas e respostas em streaming a uma plataforma web, com React/TypeScript, Node.js/Next.js e PostgreSQL.
 - Gosto de levar uma ideia do começo ao fim: API, dados, interface, testes (Vitest, Playwright, Pytest) e deploy.
 - Tecnólogo em Análise e Desenvolvimento de Sistemas (FAM) e aluno do Oracle Next Education.
 - Fora do código, campeão brasileiro de **Ultimate Frisbee**.
@@ -40,8 +40,8 @@
       <br><sub><code>FastAPI</code> <code>SQLAlchemy</code> <code>Docker</code></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://www.techdoug.me/"><img src="assets/portfolio.webp" alt="Portfólio techdoug.me"></a>
-      <br><b><a href="https://github.com/notdougz/portfolio">techdoug.me</a></b>
+      <a href="https://techdoug.com/"><img src="assets/portfolio.webp" alt="Portfólio techdoug.com"></a>
+      <br><b><a href="https://github.com/notdougz/portfolio">techdoug.com</a></b>
       <br><sub>Portfólio bilíngue com animações de scroll e currículo</sub>
       <br><sub><code>Vite</code> <code>GSAP</code> <code>JavaScript</code></sub>
     </td>
@@ -75,5 +75,5 @@ Rotinas administrativas hospitalares no **Hospital e Maternidade Santa Joana** e
   <b>Vamos conversar?</b> Full-stack, back-end ou IA aplicada:
   <a href="mailto:doug.dev@hotmail.com">doug.dev@hotmail.com</a> ·
   <a href="https://www.linkedin.com/in/douglas-oliveira-627088188/">LinkedIn</a> ·
-  <a href="https://www.techdoug.me/">techdoug.me</a>
+  <a href="https://techdoug.com/">techdoug.com</a>
 </p>
