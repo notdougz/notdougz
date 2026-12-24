@@ -1,79 +1,98 @@
 <a href="https://techdoug.com/">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.webp">
-    <img src="assets/banner-dark.webp" alt="Douglas Oliveira — desenvolvedor full-stack e IA aplicada, hoje na Humana AI">
+    <img src="assets/banner-dark.webp" alt="Olá, eu sou o Douglas Oliveira, desenvolvedor especializado em IA: agentes, LLMs, RAG e MCP. Hoje na Humana AI.">
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://techdoug.com/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-techdoug.com-70BDFF?style=for-the-badge&labelColor=0B1118" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/douglas-oliveira-627088188/"><img src="https://img.shields.io/badge/LinkedIn-Douglas%20Oliveira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1118" alt="LinkedIn"></a>
-  <a href="mailto:doug.dev@hotmail.com"><img src="https://img.shields.io/badge/E--mail-doug.dev%40hotmail.com-70BDFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1118" alt="E-mail"></a>
-  <a href="https://techdoug.com/assets/Douglas_Oliveira.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-70BDFF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=0B1118" alt="Currículo em PDF"></a>
+  <b><a href="https://techdoug.com/">Portfólio</a></b> ·
+  <b><a href="https://www.linkedin.com/in/douglas-oliveira-627088188/">LinkedIn</a></b> ·
+  <b><a href="https://techdoug.com/assets/Douglas_Oliveira.pdf">Currículo</a></b> ·
+  <b><a href="mailto:doug.dev@hotmail.com">doug.dev@hotmail.com</a></b>
 </p>
 
-<p align="center">
-  <img src="assets/typing.svg" alt="Integro LLMs e agentes a produtos web · APIs em Node.js e Python · Do back-end à interface">
-</p>
+Na Humana AI, sou desenvolvedor full-stack em uma plataforma de agentes: conecto modelos de linguagem a ferramentas e bases de conhecimento, faço as telas e as APIs, e avalio as respostas da IA antes de confiar nelas.
 
-### Sobre mim
+Quando sai ferramenta nova de IA, eu testo. A que funciona fica. Antes de programar, trabalhei cinco anos na área administrativa de hospitais.
 
-- Hoje na **[Humana AI](https://techdoug.com/#experiencia)**: integro LLMs, agentes, ferramentas e respostas em streaming a uma plataforma web, com React/TypeScript, Node.js/Next.js e PostgreSQL.
-- Gosto de levar uma ideia do começo ao fim: API, dados, interface, testes (Vitest, Playwright, Pytest) e deploy.
-- Tecnólogo em Análise e Desenvolvimento de Sistemas (FAM) e aluno do Oracle Next Education.
-- Fora do código, campeão brasileiro de **Ultimate Frisbee**.
-
-### Projetos em destaque
+### Abra e teste
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/notdougz/projeto-barbearia"><img src="assets/barbearia.webp" alt="Dashboard do sistema de agendamentos"></a>
-      <br><b><a href="https://github.com/notdougz/projeto-barbearia">Sistema de agendamentos</a></b>
-      <br><sub>Cliente real · agenda, financeiro e SMS · <b>250 testes</b> e CI/CD</sub>
-      <br><sub><code>Django</code> <code>PostgreSQL</code> <code>Railway</code></sub>
+    <td width="42%" valign="top"><a href="https://cobre.techdoug.com/"><img src="assets/meu-plano-cobre.webp" alt="Meu plano cobre? Ressonância do joelho, com o carimbo Na lista"></a></td>
+    <td valign="top">
+      <b><a href="https://cobre.techdoug.com/">Meu plano cobre?</a></b>
+      <br>Escreva o que o médico pediu e veja se o plano de saúde é obrigado a pagar, pela lista oficial da ANS.
+      <br><br>Também funciona dentro do Claude, por MCP. Com essa conexão, o modelo Haiku passou de <b>25 para 37 acertos</b> em 40 perguntas.
+      <br><br>MCP, TypeScript e Node.js · <a href="https://github.com/notdougz/meu-plano-cobre">código</a>
     </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/notdougz/first-api"><img src="assets/first-api.webp" alt="Interface da First API"></a>
-      <br><b><a href="https://github.com/notdougz/first-api">First API</a></b>
-      <br><sub>API assíncrona com JWT, tarefas isoladas por usuário e testes</sub>
-      <br><sub><code>FastAPI</code> <code>SQLAlchemy</code> <code>Docker</code></sub>
+  </tr>
+  <tr>
+    <td width="42%" valign="top"><a href="https://tarja.techdoug.com/"><img src="assets/tarja.webp" alt="Vai colar na IA? Passe a tarja antes. O texto sai com os dados cobertos e a resposta volta com os nomes"></a></td>
+    <td valign="top">
+      <b><a href="https://tarja.techdoug.com/">Tarja</a></b>
+      <br>Cobre nome, CPF e endereço do cliente antes de você colar o texto na IA. Na resposta, os nomes voltam.
+      <br><br>Nada sai do aparelho. Em decisões de tribunal, cobriu por inteiro <b>91,4% de 233 nomes</b>.
+      <br><br>TypeScript, Vite e Vitest · <a href="https://github.com/notdougz/tarja">código</a>
     </td>
-    <td width="33%" valign="top">
-      <a href="https://techdoug.com/"><img src="assets/portfolio.webp" alt="Portfólio techdoug.com"></a>
-      <br><b><a href="https://github.com/notdougz/portfolio">techdoug.com</a></b>
-      <br><sub>Portfólio bilíngue com animações de scroll e currículo</sub>
-      <br><sub><code>Vite</code> <code>GSAP</code> <code>JavaScript</code></sub>
+  </tr>
+  <tr>
+    <td width="42%" valign="top"><a href="https://flick.techdoug.com/"><img src="assets/flick.webp" alt="Flick: duas pessoas jogando frisbee em um campo ao pôr do sol"></a></td>
+    <td valign="top">
+      <b><a href="https://flick.techdoug.com/">Flick</a></b>
+      <br>Uma IA aprende a lançar frisbee na sua frente. Depois você joga contra ela.
+      <br><br>Em mil alvos que nunca viu, em campo livre, ela acerta <b>97,6%</b>.
+      <br><br>Rede neural, TypeScript e three.js · <a href="https://github.com/notdougz/flick">código</a>
     </td>
   </tr>
 </table>
 
-### Stack
+Mais cinco, para dores do dia a dia. Rodam inteiros no aparelho de quem usa, sem cadastro:
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,django,nodejs,adonis,postgres,mysql&theme=dark" alt="Python, FastAPI, Django, Node.js, AdonisJS, PostgreSQL, MySQL"><br>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,html,css&theme=dark" alt="TypeScript, JavaScript, React, Next.js, HTML, CSS"><br>
-  <img src="https://skillicons.dev/icons?i=vitest,docker,git,githubactions,vercel&theme=dark" alt="Vitest, Docker, Git, GitHub Actions, Vercel">
-</p>
+- **[Já tava assim](https://jatavaassim.techdoug.com/)**: fotografe o imóvel alugado na entrada e prove na saída que o estrago já estava lá. [Código](https://github.com/notdougz/ja-tava-assim)
+- **[O que o robô leu](https://curriculo.techdoug.com/)**: veja o texto que o sistema da vaga lê do seu currículo. [Código](https://github.com/notdougz/o-que-o-robo-leu)
+- **[Boleto Confere?](https://boleto.techdoug.com/)**: avisa quando o boleto diz uma coisa e o código paga outra. [Código](https://github.com/notdougz/boleto-confere)
+- **[Duas Folgas](https://duasfolgas.techdoug.com/)**: monta a escala do mês com duas folgas por semana e mostra onde falta gente. [Código](https://github.com/notdougz/duas-folgas)
+- **[Quem Pagou?](https://quempagou.techdoug.com/)**: cruza o extrato do banco com a lista de clientes e mostra quem pagou e quem falta. [Código](https://github.com/notdougz/quem-pagou)
 
-### Trajetória
+Os oito projetos acima são gratuitos, têm código aberto e foram feitos com o Claude Code. Outros trabalhos:
 
-- **2026 — hoje** · Desenvolvedor Full-Stack na **Humana AI** — plataforma de IA, LLMs, agentes e streaming
-- **2025 — 2026** · Desenvolvedor Full-Stack na **Appen Seguros** — automação em Python, APIs Node.js/AdonisJS, React
-- **2025** · Desenvolvedor Full-Stack **autônomo** — sistema de gestão para barbearia, do código ao deploy
+- **[Sistema de gestão para barbearia em domicílio](https://github.com/notdougz/projeto-barbearia)**, projeto de 2025, já encerrado. Agenda, financeiro e SMS com a previsão de chegada. Django, PostgreSQL e 250 testes.
+- **[techdoug.com](https://github.com/notdougz/portfolio)**, meu site, em português e inglês. HTML, CSS e JavaScript puros, com GSAP e three.js.
+
+### Como eu trabalho com IA
+
+- Quem faz não revisa o próprio trabalho. Um agente constrói, outro testa no computador e no celular.
+- Objetivo, limite e critério de aceite funcionam melhor do que um passo a passo enorme.
+- A decisão final é de uma pessoa. O agente para e me chama.
+
+### Tecnologias
+
+- **IA:** Agentes, LLMs, RAG, MCP, tool calling, evals, Vercel AI SDK, Claude Code, Codex, Cursor
+- **Linguagens:** TypeScript, JavaScript, Python, SQL
+- **Front-end:** React, Next.js, Tailwind CSS
+- **Back-end e dados:** Node.js, FastAPI, Django, AdonisJS, PostgreSQL, MySQL
+- **Testes e entrega:** Vitest, Playwright, Pytest, Docker, GitHub Actions, Vercel
+
+### Experiência
+
+- **Humana AI**, Desenvolvedor Full-Stack especializado em IA, desde março de 2026
+- **techdoug**, Fundador, desde maio de 2025
+- **Appen Seguros**, Desenvolvedor Full-Stack, de novembro de 2025 a março de 2026
+- **Hospital Santa Joana** e **Pro Matre Paulista**, área administrativa, de 2020 a 2025
 
 <details>
-<summary>Antes do desenvolvimento</summary>
+<summary><b>In English</b></summary>
 
-Rotinas administrativas hospitalares no **Hospital e Maternidade Santa Joana** e na **Pro Matre Paulista**, e jovem aprendiz na **Santa Rita Industrial e Comercial**. Essa experiência continua no meu jeito de ouvir, organizar e resolver problemas.
+<br>
+
+I'm a full-stack AI developer in São Paulo, Brazil. At Humana AI (Brazil), I work on an agent platform: I connect language models to tools and knowledge bases, build the interfaces and APIs, and evaluate AI answers before trusting them.
+
+- **[Meu plano cobre?](https://cobre.techdoug.com/?lang=en)**: Type what the doctor ordered and see if a Brazilian health plan has to pay for it. It is also an MCP server: with it, Claude Haiku went from 25 to 37 correct answers out of 40.
+- **[Tarja](https://tarja.techdoug.com/)**: Covers names, ID numbers and addresses before you paste a text into an AI. When it answers, the names come back. Nothing leaves your device.
+- **[Flick](https://flick.techdoug.com/)**: An AI learns to throw a frisbee in front of you, then you play against it. In open field, it hits 97.6% of 1,000 new targets.
+
+All three are free and open source, built with Claude Code. Five more are on my portfolio. [Portfolio in English](https://techdoug.com/en) · [Resume](https://techdoug.com/assets/Douglas_Oliveira_EN.pdf)
 
 </details>
-
----
-
-<p align="center">
-  <b>Vamos conversar?</b> Full-stack, back-end ou IA aplicada:
-  <a href="mailto:doug.dev@hotmail.com">doug.dev@hotmail.com</a> ·
-  <a href="https://www.linkedin.com/in/douglas-oliveira-627088188/">LinkedIn</a> ·
-  <a href="https://techdoug.com/">techdoug.com</a>
-</p>
