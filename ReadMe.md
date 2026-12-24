@@ -14,7 +14,7 @@
 
 Na Humana AI, sou desenvolvedor full-stack em uma plataforma de agentes: conecto modelos de linguagem a ferramentas e bases de conhecimento, faço as telas e as APIs, e avalio as respostas da IA antes de confiar nelas.
 
-Quando sai ferramenta nova de IA, eu testo. A que funciona fica. Antes do código, foram cinco anos em hospitais.
+Quando sai ferramenta nova de IA, eu testo. A que funciona fica. Antes de programar, trabalhei cinco anos na área administrativa de hospitais.
 
 ### Abra e teste
 
@@ -24,7 +24,7 @@ Quando sai ferramenta nova de IA, eu testo. A que funciona fica. Antes do códig
     <td valign="top">
       <b><a href="https://cobre.techdoug.com/">Meu plano cobre?</a></b>
       <br>Escreva o que o médico pediu e veja se o plano de saúde é obrigado a pagar, pela lista oficial da ANS.
-      <br><br>Funciona dentro do Claude, por MCP: o Haiku foi de <b>25 para 37 acertos</b> em 40 perguntas.
+      <br><br>Também funciona dentro do Claude, por MCP. Com essa conexão, o modelo Haiku passou de <b>25 para 37 acertos</b> em 40 perguntas.
       <br><br>MCP, TypeScript e Node.js · <a href="https://github.com/notdougz/meu-plano-cobre">código</a>
     </td>
   </tr>
@@ -50,16 +50,16 @@ Quando sai ferramenta nova de IA, eu testo. A que funciona fica. Antes do códig
 
 Mais cinco, para dores do dia a dia. Rodam inteiros no aparelho de quem usa, sem cadastro:
 
-- **[Já tava assim](https://jatavaassim.techdoug.com/)** Fotografe o imóvel alugado na entrada e prove na saída que o estrago já estava lá.
-- **[O que o robô leu](https://curriculo.techdoug.com/)** Veja o texto que o sistema da vaga lê do seu currículo.
-- **[Boleto Confere?](https://boleto.techdoug.com/)** Avisa quando o boleto diz uma coisa e o código paga outra.
-- **[Duas Folgas](https://duasfolgas.techdoug.com/)** A escala do mês com duas folgas por semana, e onde falta gente.
-- **[Quem Pagou?](https://quempagou.techdoug.com/)** O extrato do banco contra a lista de clientes: quem pagou e quem falta.
+- **[Já tava assim](https://jatavaassim.techdoug.com/)**: fotografe o imóvel alugado na entrada e prove na saída que o estrago já estava lá. [Código](https://github.com/notdougz/ja-tava-assim)
+- **[O que o robô leu](https://curriculo.techdoug.com/)**: veja o texto que o sistema da vaga lê do seu currículo. [Código](https://github.com/notdougz/o-que-o-robo-leu)
+- **[Boleto Confere?](https://boleto.techdoug.com/)**: avisa quando o boleto diz uma coisa e o código paga outra. [Código](https://github.com/notdougz/boleto-confere)
+- **[Duas Folgas](https://duasfolgas.techdoug.com/)**: monta a escala do mês com duas folgas por semana e mostra onde falta gente. [Código](https://github.com/notdougz/duas-folgas)
+- **[Quem Pagou?](https://quempagou.techdoug.com/)**: cruza o extrato do banco com a lista de clientes e mostra quem pagou e quem falta. [Código](https://github.com/notdougz/quem-pagou)
 
-Os oito são abertos, de graça e feitos com o Claude Code. Também tem:
+Os oito projetos acima são gratuitos, têm código aberto e foram feitos com o Claude Code. Outros trabalhos:
 
 - **[Sistema de gestão para barbearia em domicílio](https://github.com/notdougz/projeto-barbearia)**, projeto de 2025, já encerrado. Agenda, financeiro e SMS com a previsão de chegada. Django, PostgreSQL e 250 testes.
-- **[techdoug.com](https://github.com/notdougz/portfolio)**, o meu site, em português e inglês. HTML, CSS e JavaScript puros, com GSAP e three.js.
+- **[techdoug.com](https://github.com/notdougz/portfolio)**, meu site, em português e inglês. HTML, CSS e JavaScript puros, com GSAP e three.js.
 
 ### Como eu trabalho com IA
 
@@ -71,8 +71,8 @@ Os oito são abertos, de graça e feitos com o Claude Code. Também tem:
 
 - **IA:** Agentes, LLMs, RAG, MCP, tool calling, evals, Vercel AI SDK, Claude Code, Codex, Cursor
 - **Linguagens:** TypeScript, JavaScript, Python, SQL
-- **Telas:** React, Next.js, Tailwind CSS
-- **Servidor e dados:** Node.js, FastAPI, Django, AdonisJS, PostgreSQL, MySQL
+- **Front-end:** React, Next.js, Tailwind CSS
+- **Back-end e dados:** Node.js, FastAPI, Django, AdonisJS, PostgreSQL, MySQL
 - **Testes e entrega:** Vitest, Playwright, Pytest, Docker, GitHub Actions, Vercel
 
 ### Experiência
@@ -89,9 +89,9 @@ Os oito são abertos, de graça e feitos com o Claude Code. Também tem:
 
 I'm a full-stack AI developer in São Paulo, Brazil. At Humana AI (Brazil), I work on an agent platform: I connect language models to tools and knowledge bases, build the interfaces and APIs, and evaluate AI answers before trusting them.
 
-- **[Meu plano cobre?](https://cobre.techdoug.com/?lang=en)** Type what the doctor ordered and see if a Brazilian health plan has to pay for it. It is also an MCP server: with it, Claude Haiku went from 25 to 37 correct answers out of 40.
-- **[Tarja](https://tarja.techdoug.com/)** Covers names, ID numbers and addresses before you paste a text into an AI. When it answers, the names come back. Nothing leaves your device.
-- **[Flick](https://flick.techdoug.com/)** An AI learns to throw a frisbee in front of you, then you play against it. In open field, it hits 97.6% of 1,000 new targets.
+- **[Meu plano cobre?](https://cobre.techdoug.com/?lang=en)**: Type what the doctor ordered and see if a Brazilian health plan has to pay for it. It is also an MCP server: with it, Claude Haiku went from 25 to 37 correct answers out of 40.
+- **[Tarja](https://tarja.techdoug.com/)**: Covers names, ID numbers and addresses before you paste a text into an AI. When it answers, the names come back. Nothing leaves your device.
+- **[Flick](https://flick.techdoug.com/)**: An AI learns to throw a frisbee in front of you, then you play against it. In open field, it hits 97.6% of 1,000 new targets.
 
 All three are free and open source, built with Claude Code. Five more are on my portfolio. [Portfolio in English](https://techdoug.com/en) · [Resume](https://techdoug.com/assets/Douglas_Oliveira_EN.pdf)
 
