@@ -20,26 +20,30 @@ Quando sai ferramenta nova de IA, eu testo. A que funciona fica. Antes do códig
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <a href="https://cobre.techdoug.com/"><img src="assets/meu-plano-cobre.webp" alt="Meu plano cobre? Ressonância do joelho, com o carimbo Na lista"></a>
-      <br><b><a href="https://cobre.techdoug.com/">Meu plano cobre?</a></b>
+    <td width="42%" valign="top"><a href="https://cobre.techdoug.com/"><img src="assets/meu-plano-cobre.webp" alt="Meu plano cobre? Ressonância do joelho, com o carimbo Na lista"></a></td>
+    <td valign="top">
+      <b><a href="https://cobre.techdoug.com/">Meu plano cobre?</a></b>
       <br>Escreva o que o médico pediu e veja se o plano de saúde é obrigado a pagar, pela lista oficial da ANS.
       <br><br>Funciona dentro do Claude, por MCP: o Haiku foi de <b>25 para 37 acertos</b> em 40 perguntas.
-      <br><br><sub>MCP · TypeScript · Node.js · <a href="https://github.com/notdougz/meu-plano-cobre">código</a></sub>
+      <br><br>MCP, TypeScript e Node.js · <a href="https://github.com/notdougz/meu-plano-cobre">código</a>
     </td>
-    <td width="33%" valign="top">
-      <a href="https://crashtest.techdoug.com/"><img src="assets/crash-test.webp" alt="Crash Test: em 10 mil testes, 6.122 erros sem proteção e 0 com proteção"></a>
-      <br><b><a href="https://crashtest.techdoug.com/">Crash Test</a></b>
+  </tr>
+  <tr>
+    <td width="42%" valign="top"><a href="https://crashtest.techdoug.com/"><img src="assets/crash-test.webp" alt="Crash Test: em 10 mil testes, 6.122 erros sem proteção e 0 com proteção"></a></td>
+    <td valign="top">
+      <b><a href="https://crashtest.techdoug.com/">Crash Test</a></b>
       <br>A internet cai no meio do reembolso e a IA paga três vezes. Com proteção, paga uma.
       <br><br>Em 10 mil testes com um modelo roteirizado, foram <b>6.122 quebras contra 0</b>.
-      <br><br><sub>Agentes · TypeScript · GitHub Actions · <a href="https://github.com/notdougz/agent-crash-test">código</a></sub>
+      <br><br>Agentes, TypeScript e GitHub Actions · <a href="https://github.com/notdougz/agent-crash-test">código</a>
     </td>
-    <td width="33%" valign="top">
-      <a href="https://flick.techdoug.com/"><img src="assets/flick.webp" alt="Flick: duas pessoas jogando frisbee em um campo ao pôr do sol"></a>
-      <br><b><a href="https://flick.techdoug.com/">Flick</a></b>
+  </tr>
+  <tr>
+    <td width="42%" valign="top"><a href="https://flick.techdoug.com/"><img src="assets/flick.webp" alt="Flick: duas pessoas jogando frisbee em um campo ao pôr do sol"></a></td>
+    <td valign="top">
+      <b><a href="https://flick.techdoug.com/">Flick</a></b>
       <br>Uma IA aprende a lançar frisbee na sua frente. Depois você joga contra ela.
       <br><br>Em mil alvos que nunca viu, em campo livre, ela acerta <b>97,6%</b>.
-      <br><br><sub>Rede neural · TypeScript · three.js · <a href="https://github.com/notdougz/flick">código</a></sub>
+      <br><br>Rede neural, TypeScript e three.js · <a href="https://github.com/notdougz/flick">código</a>
     </td>
   </tr>
 </table>
@@ -57,13 +61,11 @@ Os três são abertos, de graça e feitos com o Claude Code. Também tem:
 
 ### Tecnologias
 
-| | |
-|---|---|
-| **IA** | Agentes, LLMs, RAG, MCP, tool calling, evals, Vercel AI SDK, Claude Code, Codex, Cursor |
-| **Linguagens** | TypeScript, JavaScript, Python, SQL |
-| **Telas** | React, Next.js, Tailwind CSS |
-| **Servidor e dados** | Node.js, FastAPI, Django, AdonisJS, PostgreSQL, MySQL |
-| **Testes e entrega** | Vitest, Playwright, Pytest, Docker, GitHub Actions, Vercel |
+- **IA:** Agentes, LLMs, RAG, MCP, tool calling, evals, Vercel AI SDK, Claude Code, Codex, Cursor
+- **Linguagens:** TypeScript, JavaScript, Python, SQL
+- **Telas:** React, Next.js, Tailwind CSS
+- **Servidor e dados:** Node.js, FastAPI, Django, AdonisJS, PostgreSQL, MySQL
+- **Testes e entrega:** Vitest, Playwright, Pytest, Docker, GitHub Actions, Vercel
 
 ### Experiência
 
