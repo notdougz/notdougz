@@ -51,7 +51,7 @@ Quando sai ferramenta nova de IA, eu testo. A que funciona fica. Antes de progra
 Mais cinco, para dores do dia a dia. Rodam inteiros no aparelho de quem usa, sem cadastro:
 
 - **[Já tava assim](https://jatavaassim.techdoug.com/)**: fotografe o imóvel alugado na entrada e prove na saída que o estrago já estava lá. [Código](https://github.com/notdougz/ja-tava-assim)
-- **[O que o robô leu](https://curriculo.techdoug.com/)**: veja o texto que o sistema da vaga lê do seu currículo. [Código](https://github.com/notdougz/o-que-o-robo-leu)
+- **[O que o robô leu](https://curriculo.techdoug.com/)**: mostra o que o sistema da vaga lê do seu currículo e o que mudar, frase por frase. Também compara com o texto da vaga. [Código](https://github.com/notdougz/o-que-o-robo-leu)
 - **[Boleto Confere?](https://boleto.techdoug.com/)**: avisa quando o boleto diz uma coisa e o código paga outra. [Código](https://github.com/notdougz/boleto-confere)
 - **[Duas Folgas](https://duasfolgas.techdoug.com/)**: monta a escala do mês com duas folgas por semana e mostra onde falta gente. [Código](https://github.com/notdougz/duas-folgas)
 - **[Quem Pagou?](https://quempagou.techdoug.com/)**: cruza o extrato do banco com a lista de clientes e mostra quem pagou e quem falta. [Código](https://github.com/notdougz/quem-pagou)
