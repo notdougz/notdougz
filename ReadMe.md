@@ -48,7 +48,16 @@ Quando sai ferramenta nova de IA, eu testo. A que funciona fica. Antes do códig
   </tr>
 </table>
 
-Os três são abertos, de graça e feitos com o Claude Code. Também tem:
+Mais seis, para dores do dia a dia. Rodam inteiros no aparelho de quem usa, sem cadastro:
+
+- **[Já tava assim](https://jatavaassim.techdoug.com/)** Fotografe o imóvel alugado na entrada e prove na saída que o estrago já estava lá.
+- **[O que o robô leu](https://curriculo.techdoug.com/)** Veja o texto que o sistema da vaga lê do seu currículo.
+- **[Boleto Confere?](https://boleto.techdoug.com/)** Avisa quando o boleto diz uma coisa e o código paga outra.
+- **[Duas Folgas](https://duasfolgas.techdoug.com/)** A escala do mês com duas folgas por semana, e onde falta gente.
+- **[Quem Pagou?](https://quempagou.techdoug.com/)** O extrato do banco contra a lista de clientes: quem pagou e quem falta.
+- **[Tarja](https://tarja.techdoug.com/)** Cobre os dados pessoais antes de colar o texto na IA, e os nomes voltam na resposta.
+
+Os nove são abertos, de graça e feitos com o Claude Code. Também tem:
 
 - **[Sistema de gestão para barbearia em domicílio](https://github.com/notdougz/projeto-barbearia)**, projeto de 2025, já encerrado. Agenda, financeiro e SMS com a previsão de chegada. Django, PostgreSQL e 250 testes.
 - **[techdoug.com](https://github.com/notdougz/portfolio)**, o meu site, em português e inglês. HTML, CSS e JavaScript puros, com GSAP e three.js.
@@ -85,6 +94,6 @@ I'm a full-stack AI developer in São Paulo, Brazil. At Humana AI (Brazil), I wo
 - **[Crash Test](https://crashtest.techdoug.com/)** The connection drops during a refund and the AI pays three times. With protection, it pays once. In 10,000 runs with a scripted model, 6,122 failures against 0.
 - **[Flick](https://flick.techdoug.com/)** An AI learns to throw a frisbee in front of you, then you play against it. In open field, it hits 97.6% of 1,000 new targets.
 
-All three are free and open source, built with Claude Code. [Portfolio in English](https://techdoug.com/en) · [Resume](https://techdoug.com/assets/Douglas_Oliveira_EN.pdf)
+All three are free and open source, built with Claude Code. Six more are on my portfolio. [Portfolio in English](https://techdoug.com/en) · [Resume](https://techdoug.com/assets/Douglas_Oliveira_EN.pdf)
 
 </details>
